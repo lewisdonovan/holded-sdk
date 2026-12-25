@@ -1,0 +1,1 @@
+{"id": "507f1f77bcf86cd799439013", "kind": "simple", "name": "Widget", "description": "A widget", "price": "99.95", "taxes": ["s_iva_21"], "total": "120.95", "has_stock": true, "stock": "15.3", "sku": "W-1", "barcode": "841000000001", "cost": "50.00", "for_sale": true, "for_purchase": false, "archived": false}
